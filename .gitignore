@@ -1,0 +1,4 @@
+# Local workbook extraction intermediates and downloaded geographic archives
+research/*.json
+research/*.csv
+research/*.zip
